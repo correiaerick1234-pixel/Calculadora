@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&family=Dancing+Script:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+/*Numeros da calculadora*/
+
+* {
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+}
+
+body {
+
+    background-image: url(img/luz.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    font-family: 'Bitcount Single';
+    height: 100vh;
+    /*viewport height = altura do meu body*/
+    display: flex;
+    /*Ativar o flexbox*/
+    justify-content: center;
+    align-items: center;
+}
+
+.calculadora {
+    background-color: goldenrod;
+    display: flex;
+    /*Ativar o flexbox*/
+    flex-direction: column;
+    gap: 10px;
+    /*Espaçamento*/
+    padding: 25px;
+    width: 320px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px;
+}
+
+#tela {
+    width: 100%;
+    height: 60px;
+    padding: 10px;
+    font-size: 20px;
+    background-color: #8ebbe7;
+    border: none;
+    text-align: right;
+    color: black;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+}
+
+.botoes {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.linha-botoes {
+    display: flex;
+    gap: 15px;
+}
+
+button {
+    font-family: 'Dancing ScriptMontserrat';
+    flex: 1;
+    padding: 20px;
+    font-size: 20px;
+    border-radius: 12px;
+    background-color: royalblue;
+    color: black;
+    cursor: pointer;
+    box-shadow: 0 4px 8px;
+    transition: all 0.2s espa;
+}
+
+button:hover {
+    background-color: cornflowerblue;
+    /*quanto passa pelo mouse mudar de cor*/
+    transform: translateY(-1px);
+}
+
+button:active {
+    transform: scale(0.95);
+    /*quanto clica no botão ele diminuir*/
+}
+
+.operador {
+    background-color: gold;
+}
+
+.operador:hover {
+    background-color: darkgoldenrod;
+}
+
+.botao-limpra {
+    background-color: deepskyblue;
+}
+
+.botao-limpra:hover {
+    background-color: darkcyan;
+}
+
+.botao-igual {
+    background-color: lime;
+}
+
+.botao-igual:hover {
+    background-color: mediumspringgreen;
+}
+
+.botao-del{
+    background-color: crimson;
+}
+
+.botao-zero {
+    flex: 2;
+}
